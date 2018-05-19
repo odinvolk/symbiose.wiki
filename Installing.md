@@ -5,3 +5,6 @@ See the [README file](https://github.com/odinvolk/symbiose/blob/master/README.md
 Run the following command:
 
  `curl -sS https://odinvolk.github.io/symbiose-installer/installer.sh | sh`
+
+# Manual installation
+## Downloading
