@@ -1,0 +1,1 @@
+This page is a guide to install Symbiose on your own web server.
